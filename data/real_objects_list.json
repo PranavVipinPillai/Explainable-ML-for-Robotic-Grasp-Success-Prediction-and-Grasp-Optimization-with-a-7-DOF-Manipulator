@@ -1,0 +1,2444 @@
+[
+ {
+  "object_id": "0166cd3012284d0cb89d0c6548f9680c",
+  "kind": "mug",
+  "split": "train",
+  "contact_median_mm": 1.0297802435186667
+ },
+ {
+  "object_id": "01e5cf82289e43758867faf1f56e8162",
+  "kind": "remote_control",
+  "split": "train",
+  "contact_median_mm": 0.5690773913523941
+ },
+ {
+  "object_id": "04e19437a0464cffae8872a725d3bc9b",
+  "kind": "popsicle",
+  "split": "train",
+  "contact_median_mm": 0.5156914033697662
+ },
+ {
+  "object_id": "0539e6b913864b389261ccc8c3076c81",
+  "kind": "cornice",
+  "split": "train",
+  "contact_median_mm": 0.7977646596338233
+ },
+ {
+  "object_id": "056cfd8c9b984719b1f96fd7829c981d",
+  "kind": "airplane",
+  "split": "train",
+  "contact_median_mm": 1.20089680982112
+ },
+ {
+  "object_id": "05a7d1d72e5e4a5ebfe7705b8166d362",
+  "kind": "coconut",
+  "split": "train",
+  "contact_median_mm": 1.4880835451401528
+ },
+ {
+  "object_id": "0612fbb3979e400aad5d99dd06305a59",
+  "kind": "dress",
+  "split": "valid",
+  "contact_median_mm": 0.832421458926065
+ },
+ {
+  "object_id": "0883b71d23d74ea6a3f0d6c9bce4d09f",
+  "kind": "fighter_jet",
+  "split": "valid",
+  "contact_median_mm": 0.3585415196065771
+ },
+ {
+  "object_id": "08fb109905b34d5fbcd715a68c5ab30c",
+  "kind": "wedding_ring",
+  "split": "train",
+  "contact_median_mm": 1.712632678500846
+ },
+ {
+  "object_id": "090772a1894b45f6813ca2a04ae0857c",
+  "kind": "tractor_(farm_equipment)",
+  "split": "train",
+  "contact_median_mm": 1.9470072932123237
+ },
+ {
+  "object_id": "092d998579834a32acc69cfe59cb4139",
+  "kind": "sunglasses",
+  "split": "train",
+  "contact_median_mm": 0.9036210758213125
+ },
+ {
+  "object_id": "0bc048539ba24a6a9a6b847e40e77f45",
+  "kind": "owl",
+  "split": "train",
+  "contact_median_mm": 1.6235142472109465
+ },
+ {
+  "object_id": "0bd9a8dfb526499cb75ccb67b6a7f738",
+  "kind": "penny_(coin)",
+  "split": "train",
+  "contact_median_mm": 1.1146822952871938
+ },
+ {
+  "object_id": "0beaa1b3ce4e4e10b5a9923dbb6cc4e5",
+  "kind": "dishwasher_detergent",
+  "split": "train",
+  "contact_median_mm": 1.4436114868650498
+ },
+ {
+  "object_id": "0e2dd2889082479d9b323a6cddfd8018",
+  "kind": "dress_hat",
+  "split": "train",
+  "contact_median_mm": 1.0533714412650887
+ },
+ {
+  "object_id": "0e541713f1144f039ec8e566e2cb9b56",
+  "kind": "gourd",
+  "split": "train",
+  "contact_median_mm": 0.6676385126499887
+ },
+ {
+  "object_id": "0e5451ae286d40088fcaefa2b6fb5e97",
+  "kind": "bedpan",
+  "split": "train",
+  "contact_median_mm": 1.064394791957701
+ },
+ {
+  "object_id": "0e768df9f0b34fd7aa742fe675427e23",
+  "kind": "binoculars",
+  "split": "train",
+  "contact_median_mm": 0.6006803423135271
+ },
+ {
+  "object_id": "0e8fde91fdb5413494e878b0fef85cda",
+  "kind": "frying_pan",
+  "split": "train",
+  "contact_median_mm": 1.127718627755656
+ },
+ {
+  "object_id": "0ec729037b4e4eb7a9df8e865ee40b09",
+  "kind": "corset",
+  "split": "train",
+  "contact_median_mm": 1.02957364334166
+ },
+ {
+  "object_id": "105338f077304fc3adebbb8d4f6a3274",
+  "kind": "wristband",
+  "split": "train",
+  "contact_median_mm": 0.7822057397615877
+ },
+ {
+  "object_id": "10c396b115a246428cd640155f9be7ab",
+  "kind": "tag",
+  "split": "train",
+  "contact_median_mm": 0.4121983498936392
+ },
+ {
+  "object_id": "10ff59eb67a84619ab019d98e24198a4",
+  "kind": "sunhat",
+  "split": "train",
+  "contact_median_mm": 0.5431533966075776
+ },
+ {
+  "object_id": "1195673235ac45f2aaafd62b3f823e94",
+  "kind": "umbrella",
+  "split": "train",
+  "contact_median_mm": 0.8925472703269206
+ },
+ {
+  "object_id": "1320bf0fd1b242cd8cfda77d381a147f",
+  "kind": "projectile_(weapon)",
+  "split": "train",
+  "contact_median_mm": 0.7299393533180605
+ },
+ {
+  "object_id": "15054c624ab34530a6e7422af81123ce",
+  "kind": "police_cruiser",
+  "split": "train",
+  "contact_median_mm": 0.4056888513315162
+ },
+ {
+  "object_id": "16d741cdfb544c4ebe1303151a6d5ddc",
+  "kind": "cap_(headwear)",
+  "split": "train",
+  "contact_median_mm": 2.806331557923235
+ },
+ {
+  "object_id": "187d6eab4f1a469eb506d1d53ecd09da",
+  "kind": "asparagus",
+  "split": "train",
+  "contact_median_mm": 0.9903605452772045
+ },
+ {
+  "object_id": "1893382c7fa24b78a0d464d62310ab7a",
+  "kind": "cistern",
+  "split": "train",
+  "contact_median_mm": 1.8990216925750099
+ },
+ {
+  "object_id": "18b60c6979054b6bb2980c5e111a1c75",
+  "kind": "stool",
+  "split": "train",
+  "contact_median_mm": 0.6204485675327178
+ },
+ {
+  "object_id": "18f3e9d66b2047b59af80d9ee90fd036",
+  "kind": "gazelle",
+  "split": "train",
+  "contact_median_mm": 1.474624099645886
+ },
+ {
+  "object_id": "19376ab6ef9e4a3aa33d465614cac27d",
+  "kind": "piggy_bank",
+  "split": "train",
+  "contact_median_mm": 0.8102571196060874
+ },
+ {
+  "object_id": "1a098ec926f544e9811a7a0b45e57e96",
+  "kind": "rabbit",
+  "split": "train",
+  "contact_median_mm": 0.7985898658571561
+ },
+ {
+  "object_id": "1ba5627725fe4d4782ad5ca6304defb8",
+  "kind": "wagon",
+  "split": "train",
+  "contact_median_mm": 1.4274069541484677
+ },
+ {
+  "object_id": "1c195eaf90b441089c46c1116cdd62b3",
+  "kind": "watermelon",
+  "split": "train",
+  "contact_median_mm": 0.827697021957553
+ },
+ {
+  "object_id": "1cd383e97d304d509109fe737a994e2b",
+  "kind": "shield",
+  "split": "train",
+  "contact_median_mm": 0.6533927781521052
+ },
+ {
+  "object_id": "1e439d130092410a9abb5c9822b39881",
+  "kind": "baguet",
+  "split": "train",
+  "contact_median_mm": 1.4119250891547241
+ },
+ {
+  "object_id": "1f06ed1e3ea6420fa2032a87f4cb30ee",
+  "kind": "trunk",
+  "split": "train",
+  "contact_median_mm": 1.1247240071092928
+ },
+ {
+  "object_id": "1f89293550d0414480b8e0033e19aed0",
+  "kind": "puncher",
+  "split": "train",
+  "contact_median_mm": 2.5181748381277806
+ },
+ {
+  "object_id": "1fdb702ad88e41e2b90a5af4037bbfd3",
+  "kind": "sink",
+  "split": "train",
+  "contact_median_mm": 1.653241121682796
+ },
+ {
+  "object_id": "201289a87b2540df9d7d706522971a85",
+  "kind": "hat",
+  "split": "train",
+  "contact_median_mm": 1.4466129264337042
+ },
+ {
+  "object_id": "20467a9af8b5415089c1b359d4253dab",
+  "kind": "pliers",
+  "split": "train",
+  "contact_median_mm": 0.7681164332446193
+ },
+ {
+  "object_id": "209c56eb6c36418abafafca259a8b818",
+  "kind": "helicopter",
+  "split": "train",
+  "contact_median_mm": 0.9346332851475031
+ },
+ {
+  "object_id": "20c3b63daa1944d2bb209fc21abc58da",
+  "kind": "pliers",
+  "split": "train",
+  "contact_median_mm": 0.33581985893711647
+ },
+ {
+  "object_id": "21af1e278bbe4fbaa5aade6295d45c7f",
+  "kind": "starfish",
+  "split": "train",
+  "contact_median_mm": 1.5253783091117872
+ },
+ {
+  "object_id": "21b09159464244b9a6f620ed4ef82d27",
+  "kind": "stepladder",
+  "split": "train",
+  "contact_median_mm": 1.0419993265522849
+ },
+ {
+  "object_id": "2225dea84eb4484fb001da955b2f0230",
+  "kind": "clutch_bag",
+  "split": "train",
+  "contact_median_mm": 0.8182675841026419
+ },
+ {
+  "object_id": "22398cff046149a29651be0fc3cf39ea",
+  "kind": "sparkler_(fireworks)",
+  "split": "train",
+  "contact_median_mm": 1.029609585751144
+ },
+ {
+  "object_id": "2258ad546c434096aab2822b8cf4cf27",
+  "kind": "loveseat",
+  "split": "train",
+  "contact_median_mm": 0.7967437371947115
+ },
+ {
+  "object_id": "227c0e5245e24f46b700339707c2410e",
+  "kind": "speaker_(stero_equipment)",
+  "split": "train",
+  "contact_median_mm": 0.43901395621577294
+ },
+ {
+  "object_id": "22e7c6f3dc1b43eb84ce081db6567e85",
+  "kind": "marker",
+  "split": "valid",
+  "contact_median_mm": 1.100015906853961
+ },
+ {
+  "object_id": "23447a79169f49a196ac6a71158d4c4e",
+  "kind": "elevator_car",
+  "split": "train",
+  "contact_median_mm": 1.063346388179295
+ },
+ {
+  "object_id": "236df1e91d6c4a33b4efa0502e50fa98",
+  "kind": "owl",
+  "split": "train",
+  "contact_median_mm": 0.795451815536949
+ },
+ {
+  "object_id": "24ce2e678e714c35baacc8691a5d79cd",
+  "kind": "slide",
+  "split": "valid",
+  "contact_median_mm": 0.5013907683204
+ },
+ {
+  "object_id": "256356dca0b14822bf0c0dc41a7d0a0d",
+  "kind": "passenger_car_(part_of_a_train)",
+  "split": "train",
+  "contact_median_mm": 1.561128517721878
+ },
+ {
+  "object_id": "259f7cd8c86b469bbceaa81aae533aa6",
+  "kind": "grizzly",
+  "split": "train",
+  "contact_median_mm": 1.515697623466853
+ },
+ {
+  "object_id": "266af5b6ef0548a0b574438d5a56889f",
+  "kind": "icecream",
+  "split": "train",
+  "contact_median_mm": 1.952903514024025
+ },
+ {
+  "object_id": "26bb5c1b06ca4825ba2bb387aa1aaae2",
+  "kind": "puncher",
+  "split": "valid",
+  "contact_median_mm": 0.6941358718738848
+ },
+ {
+  "object_id": "2704a3eb44f349b3b2982580b08faa15",
+  "kind": "cucumber",
+  "split": "train",
+  "contact_median_mm": 0.5292900060631895
+ },
+ {
+  "object_id": "27ce91e2f2754ca8bb0b00fe2644ae39",
+  "kind": "grizzly",
+  "split": "train",
+  "contact_median_mm": 1.210864774534009
+ },
+ {
+  "object_id": "2819c6fae8ac438eba43a35c2347d097",
+  "kind": "tachometer",
+  "split": "train",
+  "contact_median_mm": 1.850291632160373
+ },
+ {
+  "object_id": "286cf5c53b5c49d78102d18e11f13292",
+  "kind": "atomizer",
+  "split": "train",
+  "contact_median_mm": 1.4680176918884558
+ },
+ {
+  "object_id": "299d5672071e4954802237fb2f59ac22",
+  "kind": "chair",
+  "split": "train",
+  "contact_median_mm": 0.5203892665797791
+ },
+ {
+  "object_id": "29e24da317c34d639175f6966b7d310b",
+  "kind": "gravestone",
+  "split": "train",
+  "contact_median_mm": 1.5459223267877604
+ },
+ {
+  "object_id": "2a17bf7d6ef54f5f873e62648aa5c03f",
+  "kind": "pear",
+  "split": "train",
+  "contact_median_mm": 0.9031217606884352
+ },
+ {
+  "object_id": "2aaf15a6bd6142aeadd3897bc30e39b4",
+  "kind": "computer_keyboard",
+  "split": "train",
+  "contact_median_mm": 1.0697095032922024
+ },
+ {
+  "object_id": "2b3e6f8e37344325b98a6165030f3340",
+  "kind": "elk",
+  "split": "train",
+  "contact_median_mm": 0.48839071429863934
+ },
+ {
+  "object_id": "2b59042166864c929c4d7134f5cad444",
+  "kind": "cushion",
+  "split": "train",
+  "contact_median_mm": 0.5850761488103797
+ },
+ {
+  "object_id": "2c4785f955bb4eedb825f2e655139cb6",
+  "kind": "stereo_(sound_system)",
+  "split": "train",
+  "contact_median_mm": 1.4057388857845454
+ },
+ {
+  "object_id": "2c805951fd4942bdba0cbec78fae2fd5",
+  "kind": "fire_extinguisher",
+  "split": "train",
+  "contact_median_mm": 1.1385000137891943
+ },
+ {
+  "object_id": "2de0b46b8fb449e4adaa6ee0ca00b5d6",
+  "kind": "doughnut",
+  "split": "train",
+  "contact_median_mm": 1.702092147595843
+ },
+ {
+  "object_id": "2e5e9e39feb341049b43b4bc6ed31509",
+  "kind": "bat_(animal)",
+  "split": "train",
+  "contact_median_mm": 2.4140862034356703
+ },
+ {
+  "object_id": "2ed0b409fb994018abf11a4dc2e83da9",
+  "kind": "parasol",
+  "split": "train",
+  "contact_median_mm": 0.8987958829808218
+ },
+ {
+  "object_id": "2f6d6c2b56fb4d0cbc0d8274bc0f0730",
+  "kind": "bouquet",
+  "split": "train",
+  "contact_median_mm": 2.4996403623365975
+ },
+ {
+  "object_id": "2fb3c8c315474a6caaccc63ec00d0536",
+  "kind": "banana",
+  "split": "train",
+  "contact_median_mm": 1.3059037262483941
+ },
+ {
+  "object_id": "304bcb95e181499d93e1fd75551f59f3",
+  "kind": "forklift",
+  "split": "train",
+  "contact_median_mm": 1.792224517509844
+ },
+ {
+  "object_id": "313f70c3d2664b768c16c22c2cf83ed5",
+  "kind": "sportswear",
+  "split": "train",
+  "contact_median_mm": 0.6592182351183515
+ },
+ {
+  "object_id": "319fe609a7044bae88ba343bec58a4d9",
+  "kind": "earphone",
+  "split": "train",
+  "contact_median_mm": 0.8980375631571291
+ },
+ {
+  "object_id": "31be7c8a61844c0796e96d6cf99e9776",
+  "kind": "vest",
+  "split": "train",
+  "contact_median_mm": 1.4576365551267507
+ },
+ {
+  "object_id": "335d95c24ef74c5d85791ea0fb05d366",
+  "kind": "medicine",
+  "split": "train",
+  "contact_median_mm": 1.8819630568601944
+ },
+ {
+  "object_id": "339b8902625e4f458882aeb764ecfb0c",
+  "kind": "deer",
+  "split": "train",
+  "contact_median_mm": 0.696010224053385
+ },
+ {
+  "object_id": "33ad082fda9e4d07a0889ebe8d841c6b",
+  "kind": "dragonfly",
+  "split": "train",
+  "contact_median_mm": 1.0772441726075301
+ },
+ {
+  "object_id": "33ed1e7b5e07417180bc2055e57e7d98",
+  "kind": "liquor",
+  "split": "valid",
+  "contact_median_mm": 1.146609998500146
+ },
+ {
+  "object_id": "36e3ea657d3642adb7c1a05ecf6d4d62",
+  "kind": "helicopter",
+  "split": "train",
+  "contact_median_mm": 0.3903631697277006
+ },
+ {
+  "object_id": "37cf532aae4446c4b57f82d0031bb070",
+  "kind": "shoe",
+  "split": "train",
+  "contact_median_mm": 2.426902873649249
+ },
+ {
+  "object_id": "39e6c82654e843dd819a3408374da0a8",
+  "kind": "birthday_cake",
+  "split": "train",
+  "contact_median_mm": 1.6583015119720264
+ },
+ {
+  "object_id": "3bcc0c28ced04e3abf7f6cbf004d46b4",
+  "kind": "shield",
+  "split": "train",
+  "contact_median_mm": 0.66254018960506
+ },
+ {
+  "object_id": "3c10ff21c9b84ea8a067cf8b72ba3f2a",
+  "kind": "blimp",
+  "split": "train",
+  "contact_median_mm": 0.5439866012797558
+ },
+ {
+  "object_id": "3cdcea7b797346e1a072ba8456492b88",
+  "kind": "headstall_(for_horses)",
+  "split": "train",
+  "contact_median_mm": 0.3509999392412911
+ },
+ {
+  "object_id": "3d29c0ca23734c28954c1ec0c4d8f1ed",
+  "kind": "teapot",
+  "split": "train",
+  "contact_median_mm": 1.0536270494459714
+ },
+ {
+  "object_id": "3d97ddac9bfd4a7895e9ae5fbf7667fb",
+  "kind": "step_stool",
+  "split": "train",
+  "contact_median_mm": 0.7060489936151697
+ },
+ {
+  "object_id": "3f1ea2bb356c47a9a35e262b4853862d",
+  "kind": "squid_(food)",
+  "split": "train",
+  "contact_median_mm": 0.5442325268685255
+ },
+ {
+  "object_id": "40bc83637be642d19668e0fe856b2ae0",
+  "kind": "mushroom",
+  "split": "valid",
+  "contact_median_mm": 0.3738472877531019
+ },
+ {
+  "object_id": "40d37300b3fe400fa56c2a8d1b3f576e",
+  "kind": "blazer",
+  "split": "valid",
+  "contact_median_mm": 0.5575611699961612
+ },
+ {
+  "object_id": "4116b0b4583049d5bdf55daffb0693f3",
+  "kind": "cylinder",
+  "split": "train",
+  "contact_median_mm": 1.6023153849636382
+ },
+ {
+  "object_id": "414589ca777643ff9037857760f9ea92",
+  "kind": "trophy_cup",
+  "split": "valid",
+  "contact_median_mm": 2.790958685798711
+ },
+ {
+  "object_id": "4182dd9459994e22a883069bc41fea68",
+  "kind": "painting",
+  "split": "valid",
+  "contact_median_mm": 0.9592118693450169
+ },
+ {
+  "object_id": "41a0813f4ed04559a532a3956c5ae64c",
+  "kind": "drone",
+  "split": "train",
+  "contact_median_mm": 1.1331650420175534
+ },
+ {
+  "object_id": "41b460fb56df49b88dee6d20da01ce99",
+  "kind": "chalice",
+  "split": "train",
+  "contact_median_mm": 1.4941695577303198
+ },
+ {
+  "object_id": "41dd506baf4c44bb9ba17f244f24c5f3",
+  "kind": "newsstand",
+  "split": "train",
+  "contact_median_mm": 1.6806948192380355
+ },
+ {
+  "object_id": "42467088d63744fcbc917d9f9518077f",
+  "kind": "popsicle",
+  "split": "train",
+  "contact_median_mm": 1.2482817418789645
+ },
+ {
+  "object_id": "42563f454a784d2c9bf6c473e452e088",
+  "kind": "patty_(food)",
+  "split": "train",
+  "contact_median_mm": 1.3587938959654096
+ },
+ {
+  "object_id": "42cbfc14c40b468db869bd1ac032ab75",
+  "kind": "sportswear",
+  "split": "train",
+  "contact_median_mm": 0.25520566964919805
+ },
+ {
+  "object_id": "459ce5b99da947438d3ea11d7c0d4225",
+  "kind": "teddy_bear",
+  "split": "train",
+  "contact_median_mm": 0.8474582904536205
+ },
+ {
+  "object_id": "45a0272235cc4f4a95d18905df3a3972",
+  "kind": "shopping_bag",
+  "split": "train",
+  "contact_median_mm": 1.359906623468408
+ },
+ {
+  "object_id": "46240f7b97a1467fa42532490a58e0b8",
+  "kind": "ladder",
+  "split": "train",
+  "contact_median_mm": 0.4285068966934299
+ },
+ {
+  "object_id": "46a294a3d35146f79b0fa1a1761a7d2e",
+  "kind": "lantern",
+  "split": "valid",
+  "contact_median_mm": 1.5731460222234404
+ },
+ {
+  "object_id": "473d3302496d4c62b86a5ad31f7aa374",
+  "kind": "ring",
+  "split": "train",
+  "contact_median_mm": 0.3983714786984055
+ },
+ {
+  "object_id": "47f87e3d70f644289e34cbff91255d0c",
+  "kind": "motorcycle",
+  "split": "train",
+  "contact_median_mm": 1.1162173946362548
+ },
+ {
+  "object_id": "48fd19eb272346a3b3c615e8d74758a2",
+  "kind": "bedspread",
+  "split": "train",
+  "contact_median_mm": 0.6859023727621913
+ },
+ {
+  "object_id": "4a1267b0e6504829bedc74c7ba0a7e98",
+  "kind": "corkscrew",
+  "split": "train",
+  "contact_median_mm": 0.9747931607036733
+ },
+ {
+  "object_id": "4b1b3c55979543578b00a6e4f5bae84a",
+  "kind": "table_lamp",
+  "split": "train",
+  "contact_median_mm": 0.5693236799423793
+ },
+ {
+  "object_id": "4b92c2d96bf944a2b94a4cc27dea32b6",
+  "kind": "camera_lens",
+  "split": "train",
+  "contact_median_mm": 0.8336183149768431
+ },
+ {
+  "object_id": "4c37518849f7447792dfd272ec7ec340",
+  "kind": "rodent",
+  "split": "train",
+  "contact_median_mm": 0.8366573363634118
+ },
+ {
+  "object_id": "4c7848d660cf49d69322f63636a71883",
+  "kind": "easel",
+  "split": "train",
+  "contact_median_mm": 1.0759101670972668
+ },
+ {
+  "object_id": "4d1735ef095044209e9ac12e60aec30a",
+  "kind": "spice_rack",
+  "split": "train",
+  "contact_median_mm": 0.8440059450927965
+ },
+ {
+  "object_id": "4d2f4fc53bbf4c4bb9a1fed821e0dbf3",
+  "kind": "boom_microphone",
+  "split": "train",
+  "contact_median_mm": 0.9610481095641786
+ },
+ {
+  "object_id": "4e5afd0f0c5a424a88e5391f73402548",
+  "kind": "wedding_ring",
+  "split": "train",
+  "contact_median_mm": 0.6816641132869825
+ },
+ {
+  "object_id": "4ee8be1342d34881a85ed85edf83c403",
+  "kind": "bunk_bed",
+  "split": "train",
+  "contact_median_mm": 0.7407406264125936
+ },
+ {
+  "object_id": "4fa7ebf1f33e4631963f98224531c661",
+  "kind": "pigeon",
+  "split": "train",
+  "contact_median_mm": 1.2407670447913222
+ },
+ {
+  "object_id": "500b55ef102e453ebd4fddb2f3c8b3da",
+  "kind": "seashell",
+  "split": "train",
+  "contact_median_mm": 1.4819598515461103
+ },
+ {
+  "object_id": "50cf31ce7c5f4fecae378df7a0835a20",
+  "kind": "pet",
+  "split": "train",
+  "contact_median_mm": 0.6174067546119197
+ },
+ {
+  "object_id": "5240f9af9d244146a4a25503792598fa",
+  "kind": "blazer",
+  "split": "train",
+  "contact_median_mm": 0.6035505353345978
+ },
+ {
+  "object_id": "5350e6ec2afa48ca864cc216fa4af76e",
+  "kind": "salami",
+  "split": "train",
+  "contact_median_mm": 1.7911960270552427
+ },
+ {
+  "object_id": "553b2499edee48c18089c730d72624ed",
+  "kind": "snake",
+  "split": "train",
+  "contact_median_mm": 0.6596496937843024
+ },
+ {
+  "object_id": "557971d30f8f4e5a889810edcc85cef5",
+  "kind": "cantaloup",
+  "split": "train",
+  "contact_median_mm": 0.9846251434968384
+ },
+ {
+  "object_id": "55bffef8dc834b98b40296b935e903d5",
+  "kind": "box",
+  "split": "valid",
+  "contact_median_mm": 1.364288135539625
+ },
+ {
+  "object_id": "56ab3ccae2c54a548bfce1244b840c2e",
+  "kind": "rag_doll",
+  "split": "train",
+  "contact_median_mm": 0.49802005765040935
+ },
+ {
+  "object_id": "56eb4dae6885444c8e4390411d902811",
+  "kind": "corkscrew",
+  "split": "valid",
+  "contact_median_mm": 1.0636337027963316
+ },
+ {
+  "object_id": "572ff4b067a247f18c176599ad45c67b",
+  "kind": "skirt",
+  "split": "train",
+  "contact_median_mm": 1.2701403365906052
+ },
+ {
+  "object_id": "57dea4d507f644d280405861b85ab022",
+  "kind": "deer",
+  "split": "train",
+  "contact_median_mm": 1.262502431215232
+ },
+ {
+  "object_id": "5822d8d5d7c542368bbfad252b0c26cb",
+  "kind": "drill",
+  "split": "train",
+  "contact_median_mm": 0.6553116459728687
+ },
+ {
+  "object_id": "58874dc37c2e46088cfc1c0601c7e4a1",
+  "kind": "guitar",
+  "split": "valid",
+  "contact_median_mm": 0.8149744618879136
+ },
+ {
+  "object_id": "596c71a7e55d4909b22514f3c018f15b",
+  "kind": "chandelier",
+  "split": "valid",
+  "contact_median_mm": 1.0241783830380629
+ },
+ {
+  "object_id": "59af3ba10d034484b710348dcfa319d2",
+  "kind": "fighter_jet",
+  "split": "train",
+  "contact_median_mm": 1.0434095005118598
+ },
+ {
+  "object_id": "59d2b73fd057449ba5d137e59d4fac6e",
+  "kind": "chicken_(animal)",
+  "split": "train",
+  "contact_median_mm": 0.93975318286794
+ },
+ {
+  "object_id": "5a2ee0fc0d924298bc466195034647c2",
+  "kind": "briefcase",
+  "split": "train",
+  "contact_median_mm": 1.422101940367243
+ },
+ {
+  "object_id": "5ac72b904b7b41deae78c72f1b0e0bf2",
+  "kind": "joystick",
+  "split": "train",
+  "contact_median_mm": 0.8787086065345681
+ },
+ {
+  "object_id": "5b9c84a7fcae4406b9b4ec29bd6c4a45",
+  "kind": "kite",
+  "split": "train",
+  "contact_median_mm": 0.43103930047272615
+ },
+ {
+  "object_id": "5b9e03a46de84bd58d3894cab9f40a78",
+  "kind": "curtain",
+  "split": "train",
+  "contact_median_mm": 1.0236837657654616
+ },
+ {
+  "object_id": "5cb530ebb2274747a89965f67097d161",
+  "kind": "lip_balm",
+  "split": "train",
+  "contact_median_mm": 1.2032123973027335
+ },
+ {
+  "object_id": "5fcf6ddd66804fe190389f0ae1585ccb",
+  "kind": "sportswear",
+  "split": "valid",
+  "contact_median_mm": 0.6670949424214357
+ },
+ {
+  "object_id": "60b52dd19079404386acac0c3bc33d7c",
+  "kind": "telephone",
+  "split": "train",
+  "contact_median_mm": 0.9207591676769316
+ },
+ {
+  "object_id": "627f8924e9e640d7be96f3e38c5c6330",
+  "kind": "monitor_(computer_equipment) computer_monitor",
+  "split": "train",
+  "contact_median_mm": 1.439777797701104
+ },
+ {
+  "object_id": "629e5dada20a4bacbb5ada4b5fe17e08",
+  "kind": "cake",
+  "split": "train",
+  "contact_median_mm": 1.5594532873396647
+ },
+ {
+  "object_id": "639a0f42e3a6400999ec884356bcc0c7",
+  "kind": "cleansing_agent",
+  "split": "train",
+  "contact_median_mm": 1.796683190774937
+ },
+ {
+  "object_id": "63e73114fca2471781bbd685546b4d6b",
+  "kind": "seahorse",
+  "split": "train",
+  "contact_median_mm": 1.0913576986362223
+ },
+ {
+  "object_id": "640b33ee7d784da68c25208c843b5419",
+  "kind": "wet_suit",
+  "split": "valid",
+  "contact_median_mm": 1.1789037392101132
+ },
+ {
+  "object_id": "640c89d8bd9a43839fc9b696bd3c85e1",
+  "kind": "pipe",
+  "split": "train",
+  "contact_median_mm": 1.3688282461019452
+ },
+ {
+  "object_id": "640d6af289154623b63e4b01ffce8573",
+  "kind": "coat_hanger",
+  "split": "train",
+  "contact_median_mm": 0.32428458968622614
+ },
+ {
+  "object_id": "6467eae771d94f4e8224f57f83a2a8c3",
+  "kind": "doorknob",
+  "split": "train",
+  "contact_median_mm": 0.8920982183154592
+ },
+ {
+  "object_id": "6547ecc4f59c469791133d9ab06f67c7",
+  "kind": "watch",
+  "split": "train",
+  "contact_median_mm": 0.6923986547415943
+ },
+ {
+  "object_id": "67010fac463641f7904c97a78629d697",
+  "kind": "rubber_band",
+  "split": "train",
+  "contact_median_mm": 0.883583794140346
+ },
+ {
+  "object_id": "6778c6f7e4794ecdad847a38ce13f5f1",
+  "kind": "stepladder",
+  "split": "train",
+  "contact_median_mm": 0.7424596964161922
+ },
+ {
+  "object_id": "67dfbea6a58346809116be2fefb50680",
+  "kind": "Christmas_tree",
+  "split": "train",
+  "contact_median_mm": 0.807269603232345
+ },
+ {
+  "object_id": "69e263dd52e7424eae9da46489756547",
+  "kind": "computer_keyboard",
+  "split": "train",
+  "contact_median_mm": 0.8592687519431079
+ },
+ {
+  "object_id": "6a102f4e252648ba9f868dd9e3d8ad0d",
+  "kind": "hog",
+  "split": "train",
+  "contact_median_mm": 0.5353203923027248
+ },
+ {
+  "object_id": "6afff5c83f1f4f989b53573c26072828",
+  "kind": "table-tennis_table",
+  "split": "valid",
+  "contact_median_mm": 1.1265836412772146
+ },
+ {
+  "object_id": "6c18505bd6be4ae9b1fc8b04fe96f026",
+  "kind": "goggles",
+  "split": "train",
+  "contact_median_mm": 1.184259568128591
+ },
+ {
+  "object_id": "6d14266b35f14468892123ae4122ab72",
+  "kind": "tablecloth",
+  "split": "train",
+  "contact_median_mm": 2.9518052101936343
+ },
+ {
+  "object_id": "6d64aec1c7434acfa04df8d11de67a7c",
+  "kind": "bucket",
+  "split": "train",
+  "contact_median_mm": 1.6747174983309503
+ },
+ {
+  "object_id": "6e127bf8350c4ceb90bbc5eefe4d3e4c",
+  "kind": "doormat",
+  "split": "train",
+  "contact_median_mm": 1.588536806871303
+ },
+ {
+  "object_id": "6f054321e329476d859df23b608dc7f6",
+  "kind": "garden_hose",
+  "split": "train",
+  "contact_median_mm": 1.5532154466065031
+ },
+ {
+  "object_id": "6f3b6984c2f74d64b08833b5f61c2253",
+  "kind": "phonograph_record",
+  "split": "train",
+  "contact_median_mm": 2.6517835935914746
+ },
+ {
+  "object_id": "6f89055647a843e89143e52c5560a482",
+  "kind": "fan",
+  "split": "train",
+  "contact_median_mm": 1.4783620994743194
+ },
+ {
+  "object_id": "7003e0fffd0d408d804602af2adccac2",
+  "kind": "truffle_(chocolate)",
+  "split": "train",
+  "contact_median_mm": 0.6903464591121974
+ },
+ {
+  "object_id": "70383e60cf2649cf93149b235e971595",
+  "kind": "coat_hanger",
+  "split": "valid",
+  "contact_median_mm": 0.8827736751144826
+ },
+ {
+  "object_id": "70442fa7ab914e7e97cc2974ce47bb9d",
+  "kind": "boiled_egg",
+  "split": "train",
+  "contact_median_mm": 1.1948791831985695
+ },
+ {
+  "object_id": "70db1c37b96c4c50811b68a446c0de01",
+  "kind": "slipper_(footwear)",
+  "split": "train",
+  "contact_median_mm": 0.56696986272011
+ },
+ {
+  "object_id": "70dea595c5164a34959582a19c44e8f8",
+  "kind": "cornice",
+  "split": "train",
+  "contact_median_mm": 1.4918904608987733
+ },
+ {
+  "object_id": "710ed30db285407c9aa1dd56421e6f87",
+  "kind": "alligator",
+  "split": "train",
+  "contact_median_mm": 0.8290174971205988
+ },
+ {
+  "object_id": "71243ecf771e413199b9103b5a444b9c",
+  "kind": "escargot",
+  "split": "train",
+  "contact_median_mm": 2.2638670634300726
+ },
+ {
+  "object_id": "716d06b81398435ea8e087137d5cf1ba",
+  "kind": "pliers",
+  "split": "train",
+  "contact_median_mm": 0.70437601150247
+ },
+ {
+  "object_id": "71e1a37141074168a3ead925e1f1ef19",
+  "kind": "stagecoach",
+  "split": "train",
+  "contact_median_mm": 1.4774905049701446
+ },
+ {
+  "object_id": "720f9de6144448fb834d12ddcfa40352",
+  "kind": "control",
+  "split": "train",
+  "contact_median_mm": 2.142149331919221
+ },
+ {
+  "object_id": "72cc36a8e0fa44d4b57a516c52d41418",
+  "kind": "refrigerator",
+  "split": "train",
+  "contact_median_mm": 0.5572690445062867
+ },
+ {
+  "object_id": "72d3fecdf1a44c5baf43d0d90532f873",
+  "kind": "sink",
+  "split": "train",
+  "contact_median_mm": 0.8325838589776449
+ },
+ {
+  "object_id": "73003cee6e3645ce827fc168583bdab0",
+  "kind": "shoe",
+  "split": "train",
+  "contact_median_mm": 0.769874763210562
+ },
+ {
+  "object_id": "7342b56116334f0c8289b7ba497050df",
+  "kind": "calculator",
+  "split": "train",
+  "contact_median_mm": 0.35895153958906684
+ },
+ {
+  "object_id": "741f01b969da4f1da568b2744aafa3ca",
+  "kind": "shoe",
+  "split": "train",
+  "contact_median_mm": 0.6913314607288845
+ },
+ {
+  "object_id": "74a5d1da231d464b85dc51d63493c1aa",
+  "kind": "drone",
+  "split": "train",
+  "contact_median_mm": 0.6241849303087668
+ },
+ {
+  "object_id": "7506e9731f214d37a2498115de8f7623",
+  "kind": "bunk_bed",
+  "split": "train",
+  "contact_median_mm": 0.7081993524404381
+ },
+ {
+  "object_id": "768843209e734d569d1b527c1f3511a1",
+  "kind": "chair",
+  "split": "train",
+  "contact_median_mm": 1.5707181623027302
+ },
+ {
+  "object_id": "7698651d136d440b8a2de35a4ecc2ffe",
+  "kind": "blimp",
+  "split": "train",
+  "contact_median_mm": 0.3063309046743514
+ },
+ {
+  "object_id": "771e62e4f43d4c3c81f7d35a8884578c",
+  "kind": "plume",
+  "split": "train",
+  "contact_median_mm": 0.8940370404992277
+ },
+ {
+  "object_id": "774bf1ec4c8f401d86c470010b04a855",
+  "kind": "halter_top",
+  "split": "train",
+  "contact_median_mm": 1.5055427159017754
+ },
+ {
+  "object_id": "776d44b2465f4c2c856fbe74c21d5927",
+  "kind": "calculator",
+  "split": "train",
+  "contact_median_mm": 1.7718852860183278
+ },
+ {
+  "object_id": "77e34b5b67b64963a67f0d8d5e4eacae",
+  "kind": "cracker",
+  "split": "train",
+  "contact_median_mm": 1.063407977730928
+ },
+ {
+  "object_id": "7823190220bf43c5a4a9ee28e07b19f1",
+  "kind": "telephone",
+  "split": "train",
+  "contact_median_mm": 0.42663153542050103
+ },
+ {
+  "object_id": "7824b6d021264d32a5fd7894021e9461",
+  "kind": "teakettle",
+  "split": "train",
+  "contact_median_mm": 0.363921499519715
+ },
+ {
+  "object_id": "78440f26dbb64b9ea0edf1a218ab8090",
+  "kind": "carton",
+  "split": "train",
+  "contact_median_mm": 1.283969634706077
+ },
+ {
+  "object_id": "78c531b540c84e9db17e095dd4dbe9a6",
+  "kind": "bicycle",
+  "split": "train",
+  "contact_median_mm": 0.3864854776630518
+ },
+ {
+  "object_id": "78f9cf9616ac4dc2a4fd7547fafde942",
+  "kind": "helmet",
+  "split": "train",
+  "contact_median_mm": 0.646050509377414
+ },
+ {
+  "object_id": "7953cf2a6bdc4e6a9eefca86ce5900dd",
+  "kind": "log",
+  "split": "train",
+  "contact_median_mm": 0.7598237524739241
+ },
+ {
+  "object_id": "79a43c562fd1402b8acd2984eda5d260",
+  "kind": "seashell",
+  "split": "train",
+  "contact_median_mm": 1.5536758786511475
+ },
+ {
+  "object_id": "7b14d61a88114f86a079235a16816949",
+  "kind": "carrot",
+  "split": "train",
+  "contact_median_mm": 1.3329715170174758
+ },
+ {
+  "object_id": "7b3bfdab414148a08cbf46fc105e280a",
+  "kind": "bowl",
+  "split": "train",
+  "contact_median_mm": 1.584862441424939
+ },
+ {
+  "object_id": "7d34909efb9f45d08b9d680837e76b8f",
+  "kind": "goose",
+  "split": "train",
+  "contact_median_mm": 0.30617037738698444
+ },
+ {
+  "object_id": "7e47040f75b544a2897770d5812a921c",
+  "kind": "monitor_(computer_equipment) computer_monitor",
+  "split": "train",
+  "contact_median_mm": 1.2887303400343844
+ },
+ {
+  "object_id": "7ef6dd0bdcc145609dbe4f71ea91fd75",
+  "kind": "mask",
+  "split": "train",
+  "contact_median_mm": 1.8387901951712267
+ },
+ {
+  "object_id": "7f48874e62ec41a4beafbb6c92fce097",
+  "kind": "comic_book",
+  "split": "train",
+  "contact_median_mm": 1.1876080010687478
+ },
+ {
+  "object_id": "805083c159f14cd189a37ad28c87e545",
+  "kind": "forklift",
+  "split": "train",
+  "contact_median_mm": 0.9540917827849985
+ },
+ {
+  "object_id": "81aadd826c85488180fa3fa2d5f7a0aa",
+  "kind": "thumbtack",
+  "split": "train",
+  "contact_median_mm": 1.9207655259084713
+ },
+ {
+  "object_id": "825eccb3b41c4a23b8bc89a28fb95122",
+  "kind": "headlight",
+  "split": "train",
+  "contact_median_mm": 1.1932283214500603
+ },
+ {
+  "object_id": "8298dabcec59406f9dca8eff370e2f7b",
+  "kind": "telephoto_lens",
+  "split": "train",
+  "contact_median_mm": 1.0154129284407856
+ },
+ {
+  "object_id": "82c6768ddd1e4617831063223a7f1246",
+  "kind": "cash_register",
+  "split": "train",
+  "contact_median_mm": 1.303350703675953
+ },
+ {
+  "object_id": "833a5dd05a9d40a893bf695b17f1c0d4",
+  "kind": "pole",
+  "split": "valid",
+  "contact_median_mm": 0.7900848541451347
+ },
+ {
+  "object_id": "835a3f294d034cbdaa8fed6e5f769068",
+  "kind": "headset",
+  "split": "train",
+  "contact_median_mm": 0.4793674162318262
+ },
+ {
+  "object_id": "837d98d8a77c43ea8ac1545fe022fa06",
+  "kind": "monitor_(computer_equipment) computer_monitor",
+  "split": "train",
+  "contact_median_mm": 0.873686605148638
+ },
+ {
+  "object_id": "8503ebe843d6428183a340652e5c03b1",
+  "kind": "drum_(musical_instrument)",
+  "split": "valid",
+  "contact_median_mm": 0.7119516272806014
+ },
+ {
+  "object_id": "852a943086684f03b6c3157eed78bb08",
+  "kind": "marker",
+  "split": "train",
+  "contact_median_mm": 1.833982582506547
+ },
+ {
+  "object_id": "85842981b24940ba8f9c3a973ae73b6f",
+  "kind": "trash_can",
+  "split": "train",
+  "contact_median_mm": 1.0568485728190946
+ },
+ {
+  "object_id": "859ecabda56e40a7a82097c05210f5e3",
+  "kind": "traffic_light",
+  "split": "train",
+  "contact_median_mm": 0.6580577171325535
+ },
+ {
+  "object_id": "85a79f745d484ec08d85b29992d7d576",
+  "kind": "monitor_(computer_equipment) computer_monitor",
+  "split": "train",
+  "contact_median_mm": 0.7816355069051472
+ },
+ {
+  "object_id": "86b0c9fff81e452cb67e10f4bf5833dc",
+  "kind": "candle_holder",
+  "split": "valid",
+  "contact_median_mm": 0.8273615022030144
+ },
+ {
+  "object_id": "86de082f9fcb41dd8c9cca53e0a49c45",
+  "kind": "wind_chime",
+  "split": "train",
+  "contact_median_mm": 0.4317916496961714
+ },
+ {
+  "object_id": "8870b9e07f7c41fe9f4ff44d27b95cbe",
+  "kind": "control",
+  "split": "train",
+  "contact_median_mm": 1.7410642131882057
+ },
+ {
+  "object_id": "8907f8c7c21842b7bf059b077ff99a35",
+  "kind": "race_car",
+  "split": "valid",
+  "contact_median_mm": 1.8064105409058457
+ },
+ {
+  "object_id": "8a44db6687db4e44882171d367659bb9",
+  "kind": "postcard",
+  "split": "valid",
+  "contact_median_mm": 1.5683817049697377
+ },
+ {
+  "object_id": "8c7822746cd04e348bd9471a63206f66",
+  "kind": "dustpan",
+  "split": "train",
+  "contact_median_mm": 0.6987698200570346
+ },
+ {
+  "object_id": "8d835a1ccaa34a10ab52e907dde7a9b2",
+  "kind": "canoe",
+  "split": "valid",
+  "contact_median_mm": 0.5444599807934586
+ },
+ {
+  "object_id": "90fbd4f247b444049b5bc64be3200678",
+  "kind": "coffee_table",
+  "split": "train",
+  "contact_median_mm": 2.317872853932801
+ },
+ {
+  "object_id": "91366449ce6842f784748a914e29d641",
+  "kind": "helicopter",
+  "split": "train",
+  "contact_median_mm": 0.9050259813892575
+ },
+ {
+  "object_id": "913763abd0ab4e2888cc2d43ab9d75de",
+  "kind": "lion",
+  "split": "train",
+  "contact_median_mm": 0.29903004272271877
+ },
+ {
+  "object_id": "91828a5058d9453cb088dbd97f25a29f",
+  "kind": "balloon",
+  "split": "train",
+  "contact_median_mm": 0.33606397213833133
+ },
+ {
+  "object_id": "919e4213a414421d804a3a9f19454479",
+  "kind": "sunflower",
+  "split": "train",
+  "contact_median_mm": 1.3871765560431695
+ },
+ {
+  "object_id": "91da1fad627442d1ade68f9bc3cd98dd",
+  "kind": "pencil",
+  "split": "train",
+  "contact_median_mm": 0.8273318611543145
+ },
+ {
+  "object_id": "9234d8196b73434684bcbb8092cc9e2a",
+  "kind": "chair",
+  "split": "train",
+  "contact_median_mm": 1.2947075968083284
+ },
+ {
+  "object_id": "92a1f382f1564f199e954a05ed2dc349",
+  "kind": "motor_scooter",
+  "split": "valid",
+  "contact_median_mm": 0.8474776302061549
+ },
+ {
+  "object_id": "93452f3774b4458499685fcbf8f549f0",
+  "kind": "gameboard",
+  "split": "train",
+  "contact_median_mm": 2.8992583381770474
+ },
+ {
+  "object_id": "9586b39b49324d4ca045bcbc795d4ecc",
+  "kind": "goggles",
+  "split": "train",
+  "contact_median_mm": 1.8991199330672734
+ },
+ {
+  "object_id": "95966053ee514557ac7155ac99ea9a5d",
+  "kind": "stereo_(sound_system)",
+  "split": "valid",
+  "contact_median_mm": 1.2490880172450975
+ },
+ {
+  "object_id": "9645cd0a8e084a60bc86fbfff7862c34",
+  "kind": "toolbox",
+  "split": "train",
+  "contact_median_mm": 2.5261681878795104
+ },
+ {
+  "object_id": "978f0d98d6474618a4f9047d6d9fd377",
+  "kind": "crown",
+  "split": "train",
+  "contact_median_mm": 1.261064003964983
+ },
+ {
+  "object_id": "9817b60dcd404fddb5ce16112fec2fe4",
+  "kind": "boom_microphone",
+  "split": "train",
+  "contact_median_mm": 0.7282766016225807
+ },
+ {
+  "object_id": "985466172dd34d4ca3a9b555a09ef1e2",
+  "kind": "burrito",
+  "split": "train",
+  "contact_median_mm": 0.9275505422740375
+ },
+ {
+  "object_id": "9863ce9aa4c449758a304a92dbb03d6f",
+  "kind": "cabin_car",
+  "split": "train",
+  "contact_median_mm": 1.090017640017113
+ },
+ {
+  "object_id": "98bf55f327e1412382b80a42b1116b67",
+  "kind": "armor",
+  "split": "train",
+  "contact_median_mm": 1.4492791373256524
+ },
+ {
+  "object_id": "9926c2a955ce4529858a57fd0f9d60d4",
+  "kind": "pitcher_(vessel_for_liquid)",
+  "split": "train",
+  "contact_median_mm": 0.6562745421076835
+ },
+ {
+  "object_id": "99de0cf15c0046a9afa3d3de35cfda38",
+  "kind": "cooking_utensil",
+  "split": "train",
+  "contact_median_mm": 1.646364202625152
+ },
+ {
+  "object_id": "9b59afbf4a694e8cb6daa0e0235cff86",
+  "kind": "seashell",
+  "split": "train",
+  "contact_median_mm": 0.8224427591771328
+ },
+ {
+  "object_id": "9b85b776a5c84729b797b70614064e8a",
+  "kind": "dining_table",
+  "split": "valid",
+  "contact_median_mm": 1.2537061178752742
+ },
+ {
+  "object_id": "9be9e102cd6b45de81f15aeb21a6c00e",
+  "kind": "birthday_cake",
+  "split": "train",
+  "contact_median_mm": 1.2529169876275372
+ },
+ {
+  "object_id": "9c8b2bb36dd046aa8c88fbbcd34f6e6e",
+  "kind": "cock",
+  "split": "train",
+  "contact_median_mm": 0.874709279263637
+ },
+ {
+  "object_id": "9e17a9fb77ec4bb483f68f492c92a2db",
+  "kind": "canoe",
+  "split": "train",
+  "contact_median_mm": 0.9940582449300599
+ },
+ {
+  "object_id": "9e1aa2ff2b5c47c2aeca457a3f6b2f53",
+  "kind": "broom",
+  "split": "train",
+  "contact_median_mm": 0.5768644375679812
+ },
+ {
+  "object_id": "9e7fab94d8f44c5da10128b4f8556d20",
+  "kind": "videotape",
+  "split": "train",
+  "contact_median_mm": 1.0340202540551138
+ },
+ {
+  "object_id": "9f38cf569e584667aca4c86c31e06711",
+  "kind": "pizza",
+  "split": "train",
+  "contact_median_mm": 1.643613536329042
+ },
+ {
+  "object_id": "9fcfb4575a0346268cf2f567d5b06a56",
+  "kind": "step_stool",
+  "split": "valid",
+  "contact_median_mm": 1.2529037262533456
+ },
+ {
+  "object_id": "a0a84e5e72c74a70af9c71f9302ce921",
+  "kind": "pizza",
+  "split": "train",
+  "contact_median_mm": 1.682033607983205
+ },
+ {
+  "object_id": "a1e36c54df3d4bc49c0a08f5f00618fd",
+  "kind": "avocado",
+  "split": "train",
+  "contact_median_mm": 1.9243601286819987
+ },
+ {
+  "object_id": "a22031e23f5d44258962759ab530d1fa",
+  "kind": "thermos_bottle",
+  "split": "train",
+  "contact_median_mm": 0.9425711624425847
+ },
+ {
+  "object_id": "a2318552b2e1404fb2e875421c841c6c",
+  "kind": "easel",
+  "split": "train",
+  "contact_median_mm": 0.8517184943221335
+ },
+ {
+  "object_id": "a261df98b73740aeb8b93caed543f730",
+  "kind": "martini",
+  "split": "train",
+  "contact_median_mm": 2.3417480068204375
+ },
+ {
+  "object_id": "a4369ec6aa814f25954b0f01b04e888d",
+  "kind": "goose",
+  "split": "train",
+  "contact_median_mm": 0.8526733983016779
+ },
+ {
+  "object_id": "a4795c3b0fa0431295e56eee903d82e2",
+  "kind": "stapler_(stapling_machine)",
+  "split": "train",
+  "contact_median_mm": 1.2254666715945743
+ },
+ {
+  "object_id": "a4e5a0d6c4dc44a98e4c15adf2e10435",
+  "kind": "fireplug",
+  "split": "train",
+  "contact_median_mm": 1.0881573541829472
+ },
+ {
+  "object_id": "a503ae2a7bdd43ada7f3bea3ae0a523f",
+  "kind": "cat",
+  "split": "valid",
+  "contact_median_mm": 1.2768706616311851
+ },
+ {
+  "object_id": "a5083e2fe9ac4685a129df3eefbfde1d",
+  "kind": "jacket",
+  "split": "train",
+  "contact_median_mm": 0.43787501789138045
+ },
+ {
+  "object_id": "a52703fe238f47d88e87daaa3183b0ae",
+  "kind": "polo_shirt",
+  "split": "train",
+  "contact_median_mm": 0.9151031968428183
+ },
+ {
+  "object_id": "a5923998c60547c7a7887f11f2f2088d",
+  "kind": "ginger",
+  "split": "train",
+  "contact_median_mm": 0.9968040445348285
+ },
+ {
+  "object_id": "a615760dd5b049c4976ba13011e61e68",
+  "kind": "seahorse",
+  "split": "train",
+  "contact_median_mm": 0.3669590855609663
+ },
+ {
+  "object_id": "a7793241073a48e08e92280f445a6a67",
+  "kind": "garbage_truck",
+  "split": "train",
+  "contact_median_mm": 1.1548332368448195
+ },
+ {
+  "object_id": "a800eb049d5f4ccaa85649d23ccd117f",
+  "kind": "armor",
+  "split": "train",
+  "contact_median_mm": 0.7146485561527924
+ },
+ {
+  "object_id": "a802ecd67cfc459f9f1060f188ff6fc8",
+  "kind": "drone",
+  "split": "train",
+  "contact_median_mm": 1.6527643915770442
+ },
+ {
+  "object_id": "a8ad1bf89f6c43df8e4dca7237b306da",
+  "kind": "hat",
+  "split": "train",
+  "contact_median_mm": 1.69191749153386
+ },
+ {
+  "object_id": "a8fdfaba559e4f9899944f8d50f2bda6",
+  "kind": "chair",
+  "split": "train",
+  "contact_median_mm": 0.8586210663106157
+ },
+ {
+  "object_id": "a9cb42717d294858a4691508df43d174",
+  "kind": "log",
+  "split": "train",
+  "contact_median_mm": 1.1748139523609764
+ },
+ {
+  "object_id": "aa9013a57c4e4cb787c037b5687e0bcc",
+  "kind": "cupcake",
+  "split": "train",
+  "contact_median_mm": 1.7784247830451088
+ },
+ {
+  "object_id": "aad866316e0e4af7928dfe38b465c858",
+  "kind": "space_shuttle",
+  "split": "train",
+  "contact_median_mm": 0.38578930207996126
+ },
+ {
+  "object_id": "ab37bb2a24c8485a8061fe8a3bb4debe",
+  "kind": "swimsuit",
+  "split": "train",
+  "contact_median_mm": 0.8121603198015699
+ },
+ {
+  "object_id": "abbf1556a020443c85fa5c492508b78d",
+  "kind": "stereo_(sound_system)",
+  "split": "train",
+  "contact_median_mm": 2.198302840836249
+ },
+ {
+  "object_id": "acdebb423f374ed8ba161b1c9d7ee168",
+  "kind": "thermos_bottle",
+  "split": "train",
+  "contact_median_mm": 1.897139806316986
+ },
+ {
+  "object_id": "ad9df9121bf94b71978a352cf6cec7ef",
+  "kind": "hot-air_balloon",
+  "split": "train",
+  "contact_median_mm": 1.3545299746469648
+ },
+ {
+  "object_id": "ade09852fa834238b68f77a223946c16",
+  "kind": "gun",
+  "split": "train",
+  "contact_median_mm": 0.3313956507836352
+ },
+ {
+  "object_id": "ae36ac6146a64aebbc3738b376179620",
+  "kind": "bottle_cap",
+  "split": "train",
+  "contact_median_mm": 2.0709873764380364
+ },
+ {
+  "object_id": "af51c3fdfb0a403d988d0780ba7a6e30",
+  "kind": "mallet",
+  "split": "train",
+  "contact_median_mm": 0.6322653080179256
+ },
+ {
+  "object_id": "b069fbeb341741779f5fad1abf56e322",
+  "kind": "lightbulb",
+  "split": "train",
+  "contact_median_mm": 0.6022500110594365
+ },
+ {
+  "object_id": "b0c5bacc3b1a4fe9b7f05039062e54dd",
+  "kind": "camera",
+  "split": "train",
+  "contact_median_mm": 1.3988931201422818
+ },
+ {
+  "object_id": "b0df131669d44aa0859f4a0950cd81c1",
+  "kind": "spear",
+  "split": "train",
+  "contact_median_mm": 0.25964796850759586
+ },
+ {
+  "object_id": "b0f168b52efd4644a34ab13365ac4a26",
+  "kind": "sword",
+  "split": "train",
+  "contact_median_mm": 0.8270147587612229
+ },
+ {
+  "object_id": "b1f70147994249f7bec09c836deb28a4",
+  "kind": "trailer_truck",
+  "split": "valid",
+  "contact_median_mm": 1.5394536281705617
+ },
+ {
+  "object_id": "b308d8dcc03d428dab297ad6690d9abd",
+  "kind": "radar",
+  "split": "train",
+  "contact_median_mm": 1.7928741031845652
+ },
+ {
+  "object_id": "b40ad937675341e190dc39168f5ee8d7",
+  "kind": "deer",
+  "split": "train",
+  "contact_median_mm": 0.9716064788055361
+ },
+ {
+  "object_id": "b4492758da7b45108e1591c28cf95023",
+  "kind": "coatrack",
+  "split": "train",
+  "contact_median_mm": 1.390520785658985
+ },
+ {
+  "object_id": "b49dc1778b0b430cabdbad327d6e2e0d",
+  "kind": "bedspread",
+  "split": "train",
+  "contact_median_mm": 2.2938345659532753
+ },
+ {
+  "object_id": "b4bbc7a6fd0047519211b964b69c7384",
+  "kind": "hummingbird",
+  "split": "train",
+  "contact_median_mm": 0.23874064863446903
+ },
+ {
+  "object_id": "b4bd7877b383494197e04edbe969c311",
+  "kind": "hourglass",
+  "split": "train",
+  "contact_median_mm": 0.5686797326723881
+ },
+ {
+  "object_id": "b547d81073b64d3e97200fd3ae9a74af",
+  "kind": "bed",
+  "split": "train",
+  "contact_median_mm": 2.58730461093145
+ },
+ {
+  "object_id": "b5702c673173484c99dd29816ac17ed9",
+  "kind": "postbox_(public)",
+  "split": "train",
+  "contact_median_mm": 0.4268465887974792
+ },
+ {
+  "object_id": "b592e54109174cdc8d70379f7f30e42a",
+  "kind": "fishing_rod",
+  "split": "train",
+  "contact_median_mm": 0.3899153532681076
+ },
+ {
+  "object_id": "b65f31df07a74e41b6ad969623c09d21",
+  "kind": "penguin",
+  "split": "train",
+  "contact_median_mm": 2.203467683398932
+ },
+ {
+  "object_id": "b68ca06a1edb4edaae1978fda36c6aa4",
+  "kind": "eclair",
+  "split": "valid",
+  "contact_median_mm": 1.0886237933709733
+ },
+ {
+  "object_id": "b69ad0b5456249318982aec3e0aeeb6f",
+  "kind": "desk",
+  "split": "valid",
+  "contact_median_mm": 0.7234520089397075
+ },
+ {
+  "object_id": "b86531d3096d4d32af2fe6467ff7e810",
+  "kind": "pirate_flag",
+  "split": "train",
+  "contact_median_mm": 1.4966746039421666
+ },
+ {
+  "object_id": "b882cb6e4e7645c783ab856650c4df8f",
+  "kind": "wolf",
+  "split": "valid",
+  "contact_median_mm": 0.7919914937725996
+ },
+ {
+  "object_id": "b9cbffb2c34f4771a6490c65886667a1",
+  "kind": "beef_(food)",
+  "split": "valid",
+  "contact_median_mm": 1.4434882948757186
+ },
+ {
+  "object_id": "bb20bbffdcc741b0b1513db659a9110a",
+  "kind": "water_jug",
+  "split": "train",
+  "contact_median_mm": 0.8263860124019781
+ },
+ {
+  "object_id": "bb6396c23fdd4b078c8564965dce71af",
+  "kind": "root_beer",
+  "split": "train",
+  "contact_median_mm": 0.6065826490488915
+ },
+ {
+  "object_id": "bd1e4a2c1d884ea59b16181ccab37573",
+  "kind": "calculator",
+  "split": "valid",
+  "contact_median_mm": 0.9253875681779439
+ },
+ {
+  "object_id": "bd228f381ad443fa992358a030a1153a",
+  "kind": "tiger",
+  "split": "train",
+  "contact_median_mm": 1.6999918378886976
+ },
+ {
+  "object_id": "bd5d65e9b19c429aa5e4c53504959d7e",
+  "kind": "mop",
+  "split": "train",
+  "contact_median_mm": 0.5975856014096425
+ },
+ {
+  "object_id": "be12aacca67e492d8f1f56aa45b15666",
+  "kind": "icecream",
+  "split": "train",
+  "contact_median_mm": 0.6894343126337005
+ },
+ {
+  "object_id": "be7c6a1ffa164952afabb8e0eeb0abce",
+  "kind": "sausage",
+  "split": "train",
+  "contact_median_mm": 2.1482362210799506
+ },
+ {
+  "object_id": "bfca5997cb164b09a6fe04b331dea5c2",
+  "kind": "nailfile",
+  "split": "train",
+  "contact_median_mm": 0.9061777482368728
+ },
+ {
+  "object_id": "bfde241c93014269928af8191f831224",
+  "kind": "onion",
+  "split": "valid",
+  "contact_median_mm": 0.4850453572985152
+ },
+ {
+  "object_id": "c13528cb6aa4497eaad832124ef2986b",
+  "kind": "salmon_(food)",
+  "split": "train",
+  "contact_median_mm": 1.5147041285551848
+ },
+ {
+  "object_id": "c157935029774ccfb5a58f634cc58793",
+  "kind": "stool",
+  "split": "train",
+  "contact_median_mm": 2.4355353581594996
+ },
+ {
+  "object_id": "c230649ade1b475cbbe427c8d5a9b2dc",
+  "kind": "wristband",
+  "split": "train",
+  "contact_median_mm": 1.7433248198508517
+ },
+ {
+  "object_id": "c29dd1d11bf84417b9f69db247abf0b8",
+  "kind": "bedpan",
+  "split": "train",
+  "contact_median_mm": 1.9177339839777174
+ },
+ {
+  "object_id": "c33dfff904d44f4cbca526186aaa3fc9",
+  "kind": "poncho",
+  "split": "train",
+  "contact_median_mm": 1.766687236994828
+ },
+ {
+  "object_id": "c3f713fc4e9045538f88a1179ccb2c7d",
+  "kind": "lightbulb",
+  "split": "train",
+  "contact_median_mm": 0.4190517458539536
+ },
+ {
+  "object_id": "c475f9167f5d4c21a46fe19d76f6d24c",
+  "kind": "tapestry",
+  "split": "train",
+  "contact_median_mm": 2.5401947997623022
+ },
+ {
+  "object_id": "c4a0c2e2fb624bc0af9928b0ae6407ff",
+  "kind": "teddy_bear",
+  "split": "train",
+  "contact_median_mm": 1.4080142367330628
+ },
+ {
+  "object_id": "c5ca1266a2c740a6aa3dc49ee33db56e",
+  "kind": "stirrup",
+  "split": "train",
+  "contact_median_mm": 1.1571121388723842
+ },
+ {
+  "object_id": "c6060cbaf7a84c3982072a618d18ed0b",
+  "kind": "robe",
+  "split": "train",
+  "contact_median_mm": 0.8414725557935737
+ },
+ {
+  "object_id": "c699824e4f3a46dc87e65e4f07fa3a79",
+  "kind": "fireplug",
+  "split": "valid",
+  "contact_median_mm": 1.2537418413357468
+ },
+ {
+  "object_id": "c6fef6b9a16c4599be66568c56f77b2c",
+  "kind": "dolphin",
+  "split": "train",
+  "contact_median_mm": 0.5447959099017567
+ },
+ {
+  "object_id": "c78071fe7eba49798a751fa07d0ee0fa",
+  "kind": "motorcycle",
+  "split": "train",
+  "contact_median_mm": 0.3920601019404802
+ },
+ {
+  "object_id": "c7d505db5f5f478f8abffd165361287d",
+  "kind": "stagecoach",
+  "split": "train",
+  "contact_median_mm": 1.3829508897188476
+ },
+ {
+  "object_id": "c7f79fbc547b4b85826624566739d85a",
+  "kind": "armor",
+  "split": "train",
+  "contact_median_mm": 1.5911879650251641
+ },
+ {
+  "object_id": "c83c09f67dd64617b816ae4053ca0be1",
+  "kind": "gelatin",
+  "split": "train",
+  "contact_median_mm": 0.38254554562692633
+ },
+ {
+  "object_id": "c8c10e8106c2425489b4fa4415fb182d",
+  "kind": "grill",
+  "split": "train",
+  "contact_median_mm": 2.0990242356356625
+ },
+ {
+  "object_id": "c8db5a6b6e0947c38888f476b7e4bd23",
+  "kind": "keycard",
+  "split": "valid",
+  "contact_median_mm": 0.6138584830735662
+ },
+ {
+  "object_id": "c920792a90484e3a88f61a03e077c001",
+  "kind": "turkey_(food)",
+  "split": "train",
+  "contact_median_mm": 0.6949685847697133
+ },
+ {
+  "object_id": "c9433cb2268f497491a3dfb5bab1870e",
+  "kind": "hamster",
+  "split": "train",
+  "contact_median_mm": 0.80073629552949
+ },
+ {
+  "object_id": "c9e23e65e1824d57a3a97048d11f0b54",
+  "kind": "helicopter",
+  "split": "train",
+  "contact_median_mm": 1.4210741368396929
+ },
+ {
+  "object_id": "ca725657da624228b3f0c483dd4fba9d",
+  "kind": "bedspread",
+  "split": "train",
+  "contact_median_mm": 2.6247686497055933
+ },
+ {
+  "object_id": "cab6cdc695df438ba893954bf6277c1a",
+  "kind": "pew_(church_bench)",
+  "split": "train",
+  "contact_median_mm": 1.7704687252950722
+ },
+ {
+  "object_id": "cb34dbb8bd17433d94b916d7023e0d52",
+  "kind": "foal",
+  "split": "train",
+  "contact_median_mm": 0.6996384899965112
+ },
+ {
+  "object_id": "ccad57a6f40640248a023dcee3d5cf3a",
+  "kind": "pizza",
+  "split": "train",
+  "contact_median_mm": 1.1850849177147915
+ },
+ {
+  "object_id": "ccfd5c3f62a34c83b0e5d84fe2961d9c",
+  "kind": "card",
+  "split": "train",
+  "contact_median_mm": 0.8657232054806031
+ },
+ {
+  "object_id": "cd04f34b278c41de9ff714d65e2cc2ce",
+  "kind": "shawl",
+  "split": "train",
+  "contact_median_mm": 2.5096284247848253
+ },
+ {
+  "object_id": "cd9a5677626f4b648a4a3b1e0d9ca5b9",
+  "kind": "truck",
+  "split": "train",
+  "contact_median_mm": 0.6855107570232916
+ },
+ {
+  "object_id": "ce17aabc51ba47bfbc7342a963b095e9",
+  "kind": "chicken_(animal)",
+  "split": "train",
+  "contact_median_mm": 0.7590417424769781
+ },
+ {
+  "object_id": "cedae25d954141089bc46d297970e46f",
+  "kind": "carton",
+  "split": "train",
+  "contact_median_mm": 1.1021522231619754
+ },
+ {
+  "object_id": "cf3f14b48f7b4b218b1df2a19315f3f0",
+  "kind": "birdbath",
+  "split": "train",
+  "contact_median_mm": 1.1643168552492997
+ },
+ {
+  "object_id": "cfe4fe307d0d4909b69ae838d6d184d1",
+  "kind": "backpack",
+  "split": "train",
+  "contact_median_mm": 2.0684702172657734
+ },
+ {
+  "object_id": "d01852b9ab9249748b6ddd102bfdcda0",
+  "kind": "figurine",
+  "split": "train",
+  "contact_median_mm": 1.6804938066752766
+ },
+ {
+  "object_id": "d15b3e6d7ca548c3b3705d29db16a412",
+  "kind": "race_car",
+  "split": "valid",
+  "contact_median_mm": 1.3990074983761536
+ },
+ {
+  "object_id": "d2474396006f4ba6aa84ff27e6475b45",
+  "kind": "anklet",
+  "split": "train",
+  "contact_median_mm": 0.802041845542232
+ },
+ {
+  "object_id": "d44381eb4a8448ffbc239e1ef276ac45",
+  "kind": "armor",
+  "split": "train",
+  "contact_median_mm": 1.1028152299476044
+ },
+ {
+  "object_id": "d4b47930bdc546e79abbd3d1c5433aff",
+  "kind": "magazine",
+  "split": "train",
+  "contact_median_mm": 1.5205360106638206
+ },
+ {
+  "object_id": "d61c78791f6b4f75911eba5ebc72650e",
+  "kind": "wolf",
+  "split": "train",
+  "contact_median_mm": 0.495581370635527
+ },
+ {
+  "object_id": "d628850b03e44199b6936d190283765c",
+  "kind": "gun",
+  "split": "train",
+  "contact_median_mm": 0.5446698825044892
+ },
+ {
+  "object_id": "d6757e4317b541ad81bc7a23a48a27f1",
+  "kind": "fighter_jet",
+  "split": "train",
+  "contact_median_mm": 0.9720731077353784
+ },
+ {
+  "object_id": "d68a8983d9b542e080c3a9483d3746c7",
+  "kind": "mallard",
+  "split": "valid",
+  "contact_median_mm": 0.5161178507778301
+ },
+ {
+  "object_id": "d7afff23c741411c82a5994ae9940669",
+  "kind": "dining_table",
+  "split": "train",
+  "contact_median_mm": 0.8979455613405203
+ },
+ {
+  "object_id": "d8e50ffcf376460da718b0d9d81bce99",
+  "kind": "shirt",
+  "split": "train",
+  "contact_median_mm": 1.668314644213509
+ },
+ {
+  "object_id": "d96f74f0dc6f49559083c110fef37e2f",
+  "kind": "blazer",
+  "split": "train",
+  "contact_median_mm": 0.9887095447921935
+ },
+ {
+  "object_id": "d97b0ec2bdfb4006bc4904cd7147482b",
+  "kind": "Christmas_tree",
+  "split": "train",
+  "contact_median_mm": 1.6957786787685016
+ },
+ {
+  "object_id": "dbb3f5bcf7914454b283184c2b3c1571",
+  "kind": "goose",
+  "split": "train",
+  "contact_median_mm": 1.2986600645827358
+ },
+ {
+  "object_id": "dbb854e7c6b840d78ac4b2db81937789",
+  "kind": "sausage",
+  "split": "valid",
+  "contact_median_mm": 0.43451907385705973
+ },
+ {
+  "object_id": "dc0325eeec364e89af485821637bb03f",
+  "kind": "solar_array",
+  "split": "train",
+  "contact_median_mm": 0.6329737305126176
+ },
+ {
+  "object_id": "dd2d5c0ede1e49738b616b1c6b6e8c25",
+  "kind": "newspaper",
+  "split": "train",
+  "contact_median_mm": 0.921941679849092
+ },
+ {
+  "object_id": "de20a2592a2245a6bc94b3c10fd55a79",
+  "kind": "milkshake",
+  "split": "train",
+  "contact_median_mm": 1.3058642279299972
+ },
+ {
+  "object_id": "de23895b6e9b4cfd870e30d14c2150dd",
+  "kind": "mug",
+  "split": "train",
+  "contact_median_mm": 2.1424717459478537
+ },
+ {
+  "object_id": "ded805f4810c4df4b0f9536cb70f0a08",
+  "kind": "handle",
+  "split": "valid",
+  "contact_median_mm": 0.774942519454501
+ },
+ {
+  "object_id": "df6b010c8c4d46ca82ef984886d5a3f1",
+  "kind": "crate",
+  "split": "train",
+  "contact_median_mm": 1.0909193126843237
+ },
+ {
+  "object_id": "e2bf3efb91f545de9e9b5d0926ecaa5e",
+  "kind": "leather",
+  "split": "train",
+  "contact_median_mm": 1.2165430254268013
+ },
+ {
+  "object_id": "e37ba665f10e4c42ac07b682f1a21436",
+  "kind": "seashell",
+  "split": "train",
+  "contact_median_mm": 0.713908957279105
+ },
+ {
+  "object_id": "e37fd979827a407a8e9b25c10e17991a",
+  "kind": "dirt_bike",
+  "split": "train",
+  "contact_median_mm": 0.8097172795274948
+ },
+ {
+  "object_id": "e41ce871202547039f5a7a13f7b0d6c7",
+  "kind": "hand_glass",
+  "split": "train",
+  "contact_median_mm": 1.1467678832179085
+ },
+ {
+  "object_id": "e52e5e0ebbd2473a89176545349dba34",
+  "kind": "canister",
+  "split": "train",
+  "contact_median_mm": 1.118913679674474
+ },
+ {
+  "object_id": "e7925af708214cacbc776142e31e274d",
+  "kind": "lantern",
+  "split": "train",
+  "contact_median_mm": 0.6234735957608882
+ },
+ {
+  "object_id": "e82ccc11cc1d423385f84ccfedb79652",
+  "kind": "dollhouse",
+  "split": "train",
+  "contact_median_mm": 0.9766827062676576
+ },
+ {
+  "object_id": "e89af135f53e470ba5f2bb2f056c3952",
+  "kind": "fan",
+  "split": "train",
+  "contact_median_mm": 1.8761663445221466
+ },
+ {
+  "object_id": "e8b1fb98c62d4e6ebdc48e70e633e6e3",
+  "kind": "toaster_oven",
+  "split": "train",
+  "contact_median_mm": 1.0942012289634615
+ },
+ {
+  "object_id": "e8d4c95602a74ff09bc1c62da48dc788",
+  "kind": "pony",
+  "split": "train",
+  "contact_median_mm": 0.7746909147064525
+ },
+ {
+  "object_id": "e93b720e48904e1eb354854e7501ca44",
+  "kind": "monitor_(computer_equipment) computer_monitor",
+  "split": "valid",
+  "contact_median_mm": 1.2810749477145544
+ },
+ {
+  "object_id": "ea526c2ccd044c38b3a0e4ccba393e1b",
+  "kind": "banjo",
+  "split": "train",
+  "contact_median_mm": 0.9212072859793365
+ },
+ {
+  "object_id": "eaa08a9b86d745558ef18a0186766d44",
+  "kind": "window_box_(for_plants)",
+  "split": "train",
+  "contact_median_mm": 1.4089418518131507
+ },
+ {
+  "object_id": "ec4cada0aad64e2c995000f6aadb4c0a",
+  "kind": "puppet",
+  "split": "train",
+  "contact_median_mm": 1.05410143265003
+ },
+ {
+  "object_id": "ec880a582a77461e9c95c639a06cc376",
+  "kind": "earphone",
+  "split": "train",
+  "contact_median_mm": 0.4743726729513781
+ },
+ {
+  "object_id": "ecf7e409454d450cbde731259a51bbd5",
+  "kind": "bookcase",
+  "split": "train",
+  "contact_median_mm": 1.3360279196941656
+ },
+ {
+  "object_id": "ed7707e79b774052845f90d12f44a729",
+  "kind": "giant_panda",
+  "split": "train",
+  "contact_median_mm": 1.4902747674825434
+ },
+ {
+  "object_id": "ee9bced1fcba48e299798eb22b63212e",
+  "kind": "egg",
+  "split": "train",
+  "contact_median_mm": 1.146765956949613
+ },
+ {
+  "object_id": "ef020a491f8d4cebb2ba7d0c18e5cdb3",
+  "kind": "cigarette",
+  "split": "train",
+  "contact_median_mm": 0.9355310157873509
+ },
+ {
+  "object_id": "efe65b3c28054f2399bd577d19c3e9c9",
+  "kind": "glove",
+  "split": "valid",
+  "contact_median_mm": 0.8794399234369212
+ },
+ {
+  "object_id": "f015f4de3fbd49aab0cdbb68245118f7",
+  "kind": "rifle",
+  "split": "train",
+  "contact_median_mm": 0.7034053058703132
+ },
+ {
+  "object_id": "f01778fe87a74d6f8105ef18c6321d63",
+  "kind": "sushi",
+  "split": "train",
+  "contact_median_mm": 0.7181207109458455
+ },
+ {
+  "object_id": "f12b8be631134bbdbbf78abab1f08f86",
+  "kind": "elephant",
+  "split": "valid",
+  "contact_median_mm": 0.36387290111009707
+ },
+ {
+  "object_id": "f191fe77dbd647be9741658645698fc7",
+  "kind": "straw_(for_drinking)",
+  "split": "train",
+  "contact_median_mm": 1.3069904590501786
+ },
+ {
+  "object_id": "f3521f3c4769493ab4ef3758d779afde",
+  "kind": "poster",
+  "split": "valid",
+  "contact_median_mm": 0.9864350817680506
+ },
+ {
+  "object_id": "f3c2bc67d4a54f37b41433fd67c83aa8",
+  "kind": "gravy_boat",
+  "split": "train",
+  "contact_median_mm": 0.6677469881167621
+ },
+ {
+  "object_id": "f3e7a26d3c144d0894658a7a33893fbe",
+  "kind": "owl",
+  "split": "train",
+  "contact_median_mm": 0.95727396612171
+ },
+ {
+  "object_id": "f405dd5b3e304f66bb4502467ca7fec2",
+  "kind": "shield",
+  "split": "train",
+  "contact_median_mm": 1.2556079817111896
+ },
+ {
+  "object_id": "f4c59c3813a04a1bab8ca0e1e9ab7c35",
+  "kind": "barrel",
+  "split": "train",
+  "contact_median_mm": 0.8101345985422534
+ },
+ {
+  "object_id": "f57bb579c5da4b9c95f1cb874ec558f7",
+  "kind": "refrigerator",
+  "split": "train",
+  "contact_median_mm": 1.4296837978526042
+ },
+ {
+  "object_id": "f64c5eea213748458d28a927e0b1ae69",
+  "kind": "dirt_bike",
+  "split": "valid",
+  "contact_median_mm": 1.661478518389233
+ },
+ {
+  "object_id": "f706fa6a3b54449297a7ba757bee0071",
+  "kind": "shopping_cart",
+  "split": "valid",
+  "contact_median_mm": 1.02524356129682
+ },
+ {
+  "object_id": "f794ec5130424adaa18d025d65aaac13",
+  "kind": "clasp",
+  "split": "train",
+  "contact_median_mm": 0.6761689037549481
+ },
+ {
+  "object_id": "f799e4a2db764626af2fc00dcd610542",
+  "kind": "sunflower",
+  "split": "train",
+  "contact_median_mm": 0.3523418008578547
+ },
+ {
+  "object_id": "f7e30214d97143d1933fcc699fd6d1a7",
+  "kind": "pistol",
+  "split": "valid",
+  "contact_median_mm": 1.2370850343059754
+ },
+ {
+  "object_id": "f830aa10c0274c3994f47ca0ed990681",
+  "kind": "banana",
+  "split": "train",
+  "contact_median_mm": 0.6654397191324842
+ },
+ {
+  "object_id": "f98b9b49be904dd0bc0af35564154542",
+  "kind": "identity_card",
+  "split": "train",
+  "contact_median_mm": 2.0507940128336215
+ },
+ {
+  "object_id": "f98c3e7ff9da48989d743e718c69f335",
+  "kind": "monitor_(computer_equipment) computer_monitor",
+  "split": "train",
+  "contact_median_mm": 1.564691456202153
+ },
+ {
+  "object_id": "fa0021e12f9f4ec1971345c7c9434685",
+  "kind": "clock",
+  "split": "train",
+  "contact_median_mm": 0.971264990225001
+ },
+ {
+  "object_id": "fa059adf40334e23beef2f49d05cd46f",
+  "kind": "pistol",
+  "split": "train",
+  "contact_median_mm": 1.6773151199374488
+ },
+ {
+  "object_id": "fac6cb6cadef4ebf962a772feeeae7c3",
+  "kind": "flamingo",
+  "split": "train",
+  "contact_median_mm": 0.42813086336651673
+ },
+ {
+  "object_id": "fb8932eb2a73433e8507770bcf919c55",
+  "kind": "paperweight",
+  "split": "train",
+  "contact_median_mm": 1.7072966392283369
+ },
+ {
+  "object_id": "fc87b71b4385435dbb7c9056ee97e614",
+  "kind": "key",
+  "split": "train",
+  "contact_median_mm": 1.2806678802259361
+ },
+ {
+  "object_id": "fd02124a5cfe46f3801f9a3e205fe686",
+  "kind": "guitar",
+  "split": "train",
+  "contact_median_mm": 1.1087150955318235
+ },
+ {
+  "object_id": "ff1c862d48dd40c788446e4714d8cb1b",
+  "kind": "turtle",
+  "split": "train",
+  "contact_median_mm": 1.4568658751338637
+ },
+ {
+  "object_id": "ff5d1c07cd4b4f1bbb7da5fbf09f5957",
+  "kind": "pliers",
+  "split": "train",
+  "contact_median_mm": 0.2954768167943018
+ },
+ {
+  "object_id": "ffbe6bc8412b419c826ac9a3248f5c89",
+  "kind": "table",
+  "split": "train",
+  "contact_median_mm": 0.8274095953751054
+ },
+ {
+  "object_id": "ffd5e10812564f47abb94901be99d1be",
+  "kind": "crucifix",
+  "split": "valid",
+  "contact_median_mm": 0.9200265383831453
+ }
+]

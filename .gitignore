@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+code/data/
+code/real_graspgen/data/
+code/results/app/
+data_real/
