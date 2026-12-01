@@ -1,0 +1,2 @@
+# Explainable-ML-for-Robotic-Grasp-Success-Prediction-and-Grasp-Optimization-with-a-7-DOF-Manipulator
+Explainable ML that predicts if a Franka Panda will lift an object with a given grasp. XGBoost + SHAP on 407 real GraspGen objects (162k grasps), feasibility-aware grasp selection, and a model retrained on robot executions: AUC 0.95, 86% pick success on unseen objects. Includes IEEE paper, slides and a web demo.
