@@ -10,7 +10,7 @@ The full data is larger than GitHub's 25 MB upload limit, so this folder holds s
 | `real_objects_list.json` | The 407 real GraspGen objects used (Objaverse id, category, train/valid split) |
 
 ## Full feature data (Google Drive)
-**Link:** PASTE_GOOGLE_DRIVE_LINK_HERE
+
 
 `full_feature_data.zip` (69 MB) contains:
 - `real_graspgen_data/features.csv`: 162,659 grasps on 407 real objects, 38 features + GraspGen label
