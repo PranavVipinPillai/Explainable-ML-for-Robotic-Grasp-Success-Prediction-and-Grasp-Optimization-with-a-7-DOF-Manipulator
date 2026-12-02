@@ -5,6 +5,7 @@ The full data is larger than GitHub's 25 MB upload limit, so this folder holds s
 ## Files here
 | File | What it is |
 |---|---|
+| `sample_real_graspgen_features.csv` | All 400 grasps of 5 real objects (mug, guitar, airplane, elephant, chair): 38 features + GraspGen label (`object_in_gripper`) |
 | `sample_synthetic_features.csv` | All grasps of 10 synthetic objects: 38 features + simulation label per grasp |
 | `sample_real_tabletop_features.csv` | All robot-executed grasps of 5 real GraspGen test objects: features, table features, robot label (`robot_success`) |
 | `real_objects_list.json` | The 407 real GraspGen objects used (Objaverse id, category, train/valid split) |
