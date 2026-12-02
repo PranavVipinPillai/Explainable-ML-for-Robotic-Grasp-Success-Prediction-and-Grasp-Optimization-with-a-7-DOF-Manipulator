@@ -28,7 +28,6 @@ Real GraspGen objects (407 objects, 162,659 grasps, object-disjoint 5-fold CV):
 | Method | ROC-AUC | F1 | Top-1 success |
 |---|---|---|---|
 | **XGBoost (ours)** | **0.827** | 0.858 | **91.9%** |
-| LightGBM | 0.830 | 0.858 | 90.9% |
 | Random forest | 0.823 | 0.861 | 89.2% |
 | MLP | 0.787 | 0.838 | 86.0% |
 | Logistic regression | 0.765 | 0.847 | 84.0% |
@@ -42,7 +41,6 @@ Full Panda on a table, 41 unseen real objects (GraspGen's official validation sp
 | | M0 floating model | M1 + calibration | **M4 robot-trained (ours)** |
 |---|---|---|---|
 | ROC-AUC | 0.778 | 0.809 | **0.950** |
-| Brier score | 0.153 | 0.106 | **0.066** |
 | Pick success | 83.6% | 82.0% | **86.1%** (oracle 89.3%) |
 
 Over 611 cross-validated placements, M4 picks a successful grasp 88.1% of the time vs 85.9% for M1
